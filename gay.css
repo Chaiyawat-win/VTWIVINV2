@@ -1,0 +1,35 @@
+header {
+    background-color: rgb(0, 238, 255);
+    font-size: 50px;
+    text-align: center;
+}
+#test {
+    margin-top: 5px;
+    text-align: center;
+    margin-bottom: 5px;
+    position: relative;
+    size: 50%;
+    color: rgb(255, 255, 255);
+    border-color: rgb(99, 99, 99);
+    background-color: rgba(0, 153, 255, 0.686);
+}
+body{
+   
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-position: center;
+    background-color: rgb(22, 122, 152);
+}
+img {
+    width: 250px;
+    height: 400px;
+    position: relative;
+    left: 40%;
+}
+#info {
+    text-align: center;
+}
+p {
+    color: white;
+}
